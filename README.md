@@ -14,7 +14,7 @@ into **JDownloader 2**. No clicking through each file page.
 ## 🚀 Setup (one time, 30 seconds)
 
 1. **Open the install page.** Either:
-   - go to **https://github.com/pixel-Neko/FuckingFast-DIRECT-LINK-GEN**, or
+   - go to **https://pixel-neko.github.io/FuckingFast-DIRECT-LINK-GEN/**, or
    - download this repo (*Code → Download ZIP*), unzip it, and open **`index.html`** in your browser.
 2. **Show your bookmarks bar** with `Ctrl+Shift+B` (`Cmd+Shift+B` on a Mac).
 3. **Drag the blue `FF Direct Links` button onto the bookmarks bar.**
